@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dcument</title>
+
+ 
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, purple, blue, teal);
+            font-family: Arial;
+        }
+
+        /* контейнер */
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+    transition: transform 0.6s;
+
+        }
+        
+
+        /* карточки */
+        .card {
+            width: 250px;
+            padding: 15px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            opacity: 0.5;
+            transform: scale(0.9);
+            transition: 0.3s;
+            cursor: pointer;
+    transform-origin: center;
+            
+        }
+
+        /* активная */
+        .card.active {
+            background: white;
+            color: black;
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        /* иконка */
+        .icon {
+            width: 40px;
+            height: 40px;
+            background: teal;
+            border-radius: 50%;
+        }
+        .c1{
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card ">
+            <div class="icon"></div>
+            <div>
+                <b>WHALE</b><br>
+                ocean mammal
+            </div>
+        </div>
+
+   
+
+        <div class="card c2">
+            <div class="icon"></div>
+            <div>
+                <b>FISH</b><br>
+                aquatic animal
+            </div>
+        </div>
+
+    
+    <div class="card c3">
+        <div class="icon"></div>
+        <div>
+            <b>FISH</b><br>
+            aquatic animal
+        </div>
+    </div>
+
+    <div class="card c4">
+        <div class="icon"></div>
+        <div>
+            <b>FISH</b><br>
+            aquatic animal
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script type="text/javascript" src="script.js"></script>
